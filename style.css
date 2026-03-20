@@ -1,0 +1,53 @@
+body {
+    background: #121212;
+    color: white;
+    font-family: 'Comic Sans MS', 'Arial', sans-serif; /* Adds to the 'unserious' vibe */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.bot-card {
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    border: 3px solid #ff007b;
+    width: 85%;
+    max-width: 320px;
+    box-shadow: 0 10px 30px rgba(255, 0, 123, 0.3);
+}
+
+.emoji-header { font-size: 50px; margin-bottom: 10px; }
+
+h2 { font-size: 1.2rem; color: #ff007b; }
+
+.context { font-size: 0.8rem; color: #888; margin-bottom: 20px; }
+
+button {
+    background: #ff007b;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1rem;
+    box-shadow: 0 4px 15px rgba(255, 0, 123, 0.4);
+}
+
+.spinner {
+    font-size: 40px;
+    animation: spin 1s linear infinite;
+    margin: 20px 0;
+}
+
+@keyframes spin { 100% { transform: rotate(360deg); } }
+
+#brain-log { font-style: italic; color: #00ffcc; font-size: 0.9rem; }
+
+#verdict { font-size: 3rem; margin-top: 20px; color: #fff; text-shadow: 0 0 10px #ff007b; }
+
+.hidden { display: none; }
